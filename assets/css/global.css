@@ -1,0 +1,224 @@
+/* * {
+  outline: 1px solid red;
+} */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+  }
+  
+  header {
+    background: linear-gradient(to right, #0a1220, #0b1420);
+    padding: 10px;
+  }
+
+
+  ul {
+    margin: 0 !important;
+  }
+ 
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .sol {
+    display: flex;
+    align-items: center;
+    gap: 85px;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+  
+  .header img {
+    width: 180px;
+    height: 54px;
+  }
+  
+ 
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #1a56db;
+  }
+  
+  .btn-signin {
+    background: #3b6ed5;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s;
+   
+  }
+  
+  .btn-signin:hover {
+    background: #315bb3;
+  }
+.introduction{
+    color:#fff;
+    background: linear-gradient(to bottom, #08101D, #08101D);
+}  
+.introduction .intro-left h6{
+    color: #3A68B8;
+    font-size: 18px;
+    font-weight: 600;
+}
+/* introduction layout */
+.introduction .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    gap: 40px;
+}
+
+.introduction .intro-left{
+    flex: 1;
+}
+
+.introduction .intro-right{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.introduction .intro-right img{
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+}
+
+
+
+
+
+
+
+/* brands logos section */
+.Brends-logos{
+    background: #09111E;
+}
+
+
+.Brends-logos img{
+    height: 59px;
+   
+}
+.learn-more{
+  background: #020A18;
+
+  padding: 60px 0;
+}
+
+.learnmore {
+  background: #020A18;
+}
+
+/* awards section */
+.awards {
+  padding: 60px 20px;
+  background: #09111E;
+}
+
+.awards-cards {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.awards .card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.awards .card img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/*learn-more olan hissenin yazilari*/
+.introduction .learnmore h1{
+color: #fff;
+}
+.learnmore-right h1{
+  color:#fff
+}
+.learnmore-right p{
+  color: #fff;
+}
+
+/* h1 və p arasında boşluq  */
+.intro-left h1,
+.learnmore-right h1 {
+  padding-bottom: 20px;
+}
+
+/* p və butonlar arasında boşluq */
+.intro-left p,
+.learnmore-right p {
+  padding-bottom: 20px;
+}
+
+
+.buttons button {
+  background-color: #3A68B8;
+  border: none;
+  color:#fff;
+  padding:10px 20px;
+  border-radius: 5px;
+}
+
+.learnmore-right button {
+  background-color: #3A68B8;
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px){
+    .introduction .container{
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+    }
+
+   
+}
+
+@media(min-width:768px) {
+   .learnmore-left img  {
+      max-width:500px;
+    }
+}
